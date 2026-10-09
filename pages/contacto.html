@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Digi-Ley</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="../index.html">
+            <img src="../img/logoj.jpg" alt="Logo Digi-Ley">
+        </a>
+        <nav>
+            <ul class="navbar">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../index.html#hero">Servicios</a></li>
+                <li><a href="../index.html#resenas">Reseñas</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="mobile">
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </header>
+
+<main>
+        <section class="contacto-section section-p1">
+            <form action="https://formspree.io/f/xqakpoyr" method="POST" class="form-contacto">
+                <span>CONSULTA LEGAL</span>
+                <h2>Contactate con nuestro equipo</h2>
+
+                <div>
+                    <input type="text" id="nombre" name="nombre" placeholder="Nombre y apellido" required>
+                </div>
+
+                <div>
+                    <input type="email" id="email" name="email" placeholder="Correo electrónico de contacto" required>
+                </div>
+
+                <div>
+                    <input type="text" id="asunto" name="asunto" placeholder="Rama o motivo de la consulta (ej. Civil, Laboral, Penal)" required>
+                </div>
+
+                <div>
+                    <textarea id="mensaje" name="mensaje" cols="30" rows="6" placeholder="Detallá brevemente tu caso o consulta..." required></textarea>
+                </div>
+
+                <button type="submit">Enviar Consulta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Digi-Ley Estudio Jurídico | Pre Entrega Talento Tech</p>
+    </footer>
+
+</body>
+
+</html>
