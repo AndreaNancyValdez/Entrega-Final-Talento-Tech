@@ -1,0 +1,131 @@
+
+.servicios-section {
+    background-color: #fefeff;
+    min-height: 70vh;
+}
+
+.servicios-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.servicios-intro span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #607d8b;
+    letter-spacing: 1px;
+}
+
+.servicios-intro h2 {
+    font-size: 36px;
+    margin: 15px 0;
+    color: #141414;
+}
+
+.servicios-intro p {
+    color: #465b52;
+    line-height: 1.7;
+}
+
+/*GRID*/
+
+.grid-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/*TARJETAS*/
+
+.servicio-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #088178;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.servicio-card h3 {
+    color: #1a1a1a;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.servicio-card p {
+    color: #465b52;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* RESPONSIVE*/
+
+@media (max-width: 576px) {
+    .servicios-section {
+        padding: 40px 20px;
+    }
+
+    .servicios-intro h2 {
+        font-size: 28px;
+    }
+
+    .servicio-card {
+        padding: 25px;
+    }
+}
+
+
+/* HONORARIOS */
+
+.honorarios-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 70px auto 40px;
+}
+
+.honorarios-intro span {
+    font-size: 13px;
+    font-weight: 600;
+    color: #607d8b;
+    letter-spacing: 1px;
+}
+
+.honorarios-intro h2 {
+    font-size: 36px;
+    margin: 15px 0;
+    color: #1a1a1a;
+}
+
+.honorarios-intro p {
+    color: #465b52;
+    line-height: 1.7;
+}
+
+.servicio-card h2 {
+    color: #088178;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/*BOTON*/
+
+.agregarCarrito {
+    background-color: #088178;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.agregarCarrito:hover {
+    background-color: #066b63;
+}

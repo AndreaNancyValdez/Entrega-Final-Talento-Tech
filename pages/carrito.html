@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito | Digi-Ley</title>
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../Estilos/carrito.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="../index.html">
+            <img src="../img/logoj.jpg" alt="Logo Digi-Ley">
+        </a>
+
+        <nav>
+            <ul class="navbar">
+                <li><a href="../index.html#hero">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="../index.html#resenas">Reseñas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <a href="carrito.html" class="active">
+                        <i class="fas fa-shopping-cart"></i> Carrito
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="mobile">
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="carrito-section section-p1">
+
+            <div class="servicios-intro">
+                <span>TUS SERVICIOS SELECCIONADOS</span>
+                <h2>Carrito de consultas</h2>
+                <p>
+                    Revisá las modalidades de atención seleccionadas
+                    y calculá el costo estimado según las horas solicitadas.
+                </p>
+            </div>
+
+            <div class="tabla-carrito">
+                <table width="100%">
+                    <thead>
+                        <tr>
+                            <td>ELIMINAR</td>
+                            <td>SERVICIO</td>
+                            <td>PRECIO POR HORA</td>
+                            <td>HORAS</td>
+                            <td>SUBTOTAL</td>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tabla_carrito">
+                        <!-- cargar servicios aquí -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="resumen-carrito">
+
+                <h3>Total del Carrito</h3>
+                <table>
+                    <tr>
+                        <td>Subtotal estimado</td>
+                        <td id="subtotal-carrito">$0</td>
+                    </tr>
+
+                    <tr>
+                        <td><strong>Total estimado</strong></td>
+                        <td><strong id="total-carrito">$0</strong></td>
+                    </tr>
+                </table>
+
+                <button onclick="location.href='contacto.html'">
+                    Solicitar consulta
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Digi-Ley Estudio Jurídico | Pre Entrega Talento Tech</p>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="../carrito.js"></script>
+
+</body>
+</html>

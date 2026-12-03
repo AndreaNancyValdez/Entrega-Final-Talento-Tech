@@ -1,0 +1,109 @@
+
+.carrito-section {
+    background-color: #f9fafc;
+    min-height: 70vh;
+}
+
+.tabla-carrito {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 40px;
+}
+
+.tabla-carrito table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.tabla-carrito thead {
+    border: 1px solid #e6e5e5;
+    border-left: none;
+    border-right: none;
+}
+
+.tabla-carrito thead td {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 13px;
+    padding: 18px 10px;
+}
+
+.tabla-carrito tbody tr {
+    border-bottom: 1px solid #e6e5e5;
+}
+
+.tabla-carrito tbody td {
+    padding: 18px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.tabla-carrito button {
+    background: none;
+    border: none;
+    color: #088178;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.tabla-carrito input {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.resumen-carrito {
+    width: 100%;
+    max-width: 450px;
+    margin: 40px 0 0 auto;
+    padding: 25px;
+    border: 1px solid #e6e5e5;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.resumen-carrito h3 {
+    margin-bottom: 20px;
+}
+
+.resumen-carrito table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.resumen-carrito td {
+    padding: 12px 0;
+    border-bottom: 1px solid #e6e5e5;
+}
+
+.resumen-carrito td:last-child {
+    text-align: right;
+}
+
+.resumen-carrito button {
+    background-color: #088178;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.resumen-carrito button:hover {
+    background-color: #066b63;
+}
+
+@media (max-width: 576px) {
+    .carrito-section {
+        padding: 30px 15px;
+    }
+
+    .resumen-carrito {
+        max-width: 100%;
+    }
+}
