@@ -27,4 +27,4 @@ Digi-Ley es un sitio web institucional que presenta los servicios y las modalida
 
 ## Conclusión
 
-Asimismo, constituye una experiencia de aprendizaje en programación y desarrollo web, orientada a la aplicacion practicá de un proyecto con una finalidad profesional y social. 
+Asimismo, constituye una experiencia de aprendizaje en programación y desarrollo web, orientada a la aplicacion practicá de un proyecto con una finalidad profesional y social.
